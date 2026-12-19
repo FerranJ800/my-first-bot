@@ -1,0 +1,8 @@
+{
+  "name": "my-first-bot",
+  "main": "index.js",
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "pino": "latest"
+  }
+}
